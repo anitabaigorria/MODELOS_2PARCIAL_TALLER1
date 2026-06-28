@@ -1,0 +1,5 @@
+[
+  { "Id": 1, "Nombre": "Memoria RAM 8GB DDR4", "Precio": 25000.00, "Cantidad": 5 },
+  { "Id": 2, "Nombre": "Disco SSD Kingston 480GB", "Precio": 38000.00, "Cantidad": 1 },
+  { "Id": 3, "Nombre": "Pasta Térmica Arctic MX-4", "Precio": 12000.00, "Cantidad": 2 }
+]

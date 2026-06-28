@@ -1,0 +1,5 @@
+[
+  { "NumeroJugador": 10, "Nombre": "Ana", "Talle": "M", "CostoCamiseta": 15000.00, "MontoSeniado": 15000.00 },
+  { "NumeroJugador": 5, "Nombre": "Julieta", "Talle": "S", "CostoCamiseta": 15000.00, "MontoSeniado": 5000.00 },
+  { "NumeroJugador": 2, "Nombre": "Micaela", "Talle": "L", "CostoCamiseta": 15000.00, "MontoSeniado": 0.00 }
+]
